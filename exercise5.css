@@ -1,0 +1,31 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+body {
+    background-color:darkgoldenrod;
+    text-align: center;
+}
+
+.titlebar {
+    color: black;
+    padding: 20px;
+    border-bottom: 10px;
+    
+}
+
+.gallery {
+    display: flex;
+    background-color:burlywood;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 20px;
+    edge: curved;
+}
+
+.gallery img {
+    border-radius: 20px;
+    margin: 3px;        
+    object-fit: cover;  
+}
+
