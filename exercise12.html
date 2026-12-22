@@ -1,0 +1,30 @@
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+    .container {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .one {
+        background-color:brown;
+        width: 100px;
+        height: 150px;
+        margin: 3px;
+        flex-basis: 20%;
+    }
+
+    @media screen and (max-width: 800px) {
+        .one {
+            flex-basis: 40%;
+        }
+    }
+</style>
+
+<div class="container">
+    <div class="one"></div>
+    <div class="one"></div>
+    <div class="one"></div> 
+    <div class="one"></div>
+    
+</div>
